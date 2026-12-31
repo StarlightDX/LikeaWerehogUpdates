@@ -1,8 +1,8 @@
 add mod.ini
 add mod.json
 
-delete Core/Common/Languages/English
-delete Core/Common/Languages/English
+delete Core/Common/Languages/English/WorldMap.ar.00
+delete Core/Common/Languages/English/WorldMap.arl
 
 add Core/CommonFont/Languages/English/+EvilActionCommon.ar.00
 add Core/CommonFont/Languages/English/+EvilActionCommon.arl
