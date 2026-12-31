@@ -9,6 +9,31 @@ delete Core/Common/Languages/English/+WorldMap.arl
 remove Core/Common/Languages/English/+WorldMap.ar.00
 remove Core/Common/Languages/English/+WorldMap.arl
 
+add Core/DragonDojo/Berserker/+EvilSonic.ar.00
+add Core/DragonDojo/Berserker/+EvilSonic.arl
+add Core/DragonDojo/Buster/+EvilSonic.ar.00
+add Core/DragonDojo/Buster/+EvilSonic.arl
+add Core/DragonDojo/Hermit/+EvilSonic.ar.00
+add Core/DragonDojo/Hermit/+EvilSonic.arl
+add Core/DragonDojo/Slasher/+EvilSonic.ar.00
+add Core/DragonDojo/Slasher/+EvilSonic.arl
+add Core/ExtremeFury/Beast/+EvilSonic.ar.00
+add Core/ExtremeFury/Beast/+EvilSonic.arl
+add Core/ExtremeFury/Brawler/+EvilSonic.ar.00
+add Core/ExtremeFury/Brawler/+EvilSonic.arl
+add Core/ExtremeFury/Legend/+EvilSonic.ar.00
+add Core/ExtremeFury/Legend/+EvilSonic.ar.01
+add Core/ExtremeFury/Legend/+EvilSonic.arl
+add Core/ExtremeFury/Reborn/+EvilSonic.ar.00
+add Core/ExtremeFury/Reborn/+EvilSonic.arl
+add Core/ExtremeFury/Rush/+EvilSonic.ar.00
+add Core/ExtremeFury/Rush/+EvilSonic.arl
+add Core/ExtremeFury/Werehog/+EvilSonic.ar.00
+add Core/ExtremeFury/Werehog/+EvilSonic.ar.01
+add Core/ExtremeFury/Werehog/+EvilSonic.arl
+add Core/HedgehogMayCry/DarkSlayer/+EvilSonic.ar.00
+add Core/HedgehogMayCry/DarkSlayer/+EvilSonic.arl
+
 add Core/CommonFont/Languages/English/+EvilActionCommon.ar.00
 add Core/CommonFont/Languages/English/+EvilActionCommon.arl
 add Core/CommonFont/Languages/English/+Town_Africa_Common.ar.00
