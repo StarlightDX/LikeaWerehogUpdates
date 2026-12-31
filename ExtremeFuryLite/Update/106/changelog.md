@@ -1,4 +1,4 @@
-## Update 1.0.6.
+## Update 1.0.6.sadsdas
 - Added full translations for new text and dialogue added by the mod.
 - Added a patch that will allow you to use the mod without the DLC installed.
 
