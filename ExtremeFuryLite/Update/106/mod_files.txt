@@ -1,6 +1,9 @@
 add mod.ini
 add mod.json
 
+add EXTRA/BaseGameLanguageSupport.zip
+add EXTRA/DLCLanguageSupport.zip
+
 delete Core/Common/Languages/English/+WorldMap.ar.00
 delete Core/Common/Languages/English/+WorldMap.arl
 remove Core/Common/Languages/English/+WorldMap.ar.00
