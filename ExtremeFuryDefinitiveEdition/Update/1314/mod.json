@@ -13,7 +13,7 @@
 //          "Type": "DebugStyle",
 //          "MinValue": null,
 //          "MaxValue": null,
-//          "DefaultValue": "./Core/Dummy/"
+//          "DefaultValue": "Core/Dummy/"
 //        }
 //      ]
 //    },
@@ -32,7 +32,7 @@
           "Type": "BaseContent",
           "MinValue": null,
           "MaxValue": null,
-          "DefaultValue": "./Core/Base/"
+          "DefaultValue": "Core/Base/"
         },
         {
           "Name": "IncludeDir2",
@@ -47,7 +47,7 @@
           "Type": "Gaiden",
           "MinValue": null,
           "MaxValue": null,
-          "DefaultValue": "./Core/Gaiden/"
+          "DefaultValue": "Core/Gaiden/"
         },
         {
           "Name": "IncludeDir3",
@@ -62,7 +62,7 @@
           "Type": "ExtremeFury",
           "MinValue": null,
           "MaxValue": null,
-          "DefaultValue": "./Core/Kiwami/"
+          "DefaultValue": "Core/Kiwami/"
         }
       ]
     },
@@ -79,7 +79,7 @@
           "Type": "DifficultyLAW",
           "MinValue": null,
           "MaxValue": null,
-          "DefaultValue": "./Core/Dummy/"
+          "DefaultValue": "Core/Dummy/"
         },
 //        {
 //          "Name": "IncludeDir25",
@@ -90,7 +90,7 @@
 //          "Type": "DifficultyHMC",
 //          "MinValue": null,
 //          "MaxValue": null,
-//          "DefaultValue": "./Core/Dummy/"
+//          "DefaultValue": "Core/Dummy/"
 //        },
 //        {
 //          "Name": "IncludeDir5",
@@ -101,7 +101,7 @@
 //          "Type": "FurQuality",
 //          "MinValue": null,
 //          "MaxValue": null,
-//          "DefaultValue": "./Core/Dummy/"
+//          "DefaultValue": "Core/Dummy/"
 //        },
         {
           "Name": "IncludeDir16",
@@ -118,7 +118,7 @@
           "Type": "GameplayModel",
           "MinValue": null,
           "MaxValue": null,
-          "DefaultValue": "./Config/GameplayModel/Vanilla+/"
+          "DefaultValue": "Config/GameplayModel/Vanilla+/"
         },
         {
           "Name": "IncludeDir6",
@@ -129,7 +129,7 @@
           "Type": "BattleTheme",
           "MinValue": null,
           "MaxValue": null,
-          "DefaultValue": "./Config/BattleTheme/"
+          "DefaultValue": "Config/BattleTheme/"
         },
         {
           "Name": "IncludeDir7",
@@ -140,7 +140,7 @@
           "Type": "Jingle",
           "MinValue": null,
           "MaxValue": null,
-          "DefaultValue": "./Config/Jingle/"
+          "DefaultValue": "Config/Jingle/"
         },
         {
           "Name": "IncludeDir17",
@@ -151,7 +151,7 @@
           "Type": "ExtraMedia",
           "MinValue": null,
           "MaxValue": null,
-          "DefaultValue": "./Config/ExtraMedia/"
+          "DefaultValue": "Config/ExtraMedia/"
         },
         {
           "Name": "IncludeDir8",
@@ -166,7 +166,7 @@
           "Type": "OneHitKO",
           "MinValue": null,
           "MaxValue": null,
-          "DefaultValue": "./Config/ForeignInputSystem/"
+          "DefaultValue": "Config/ForeignInputSystem/"
         },
         {
           "Name": "IncludeDir9",
@@ -181,7 +181,7 @@
           "Type": "RingAllergy",
           "MinValue": null,
           "MaxValue": null,
-          "DefaultValue": "./Core/Dummy/"
+          "DefaultValue": "Core/Dummy/"
         },
       ]
     },
@@ -198,7 +198,7 @@
 //          "Type": "HeadsUp",
 //          "MinValue": null,
 //          "MaxValue": null,
-//          "DefaultValue": "./Config/UserInterface/HeadsUp/BetterShield/"
+//          "DefaultValue": "Config/UserInterface/HeadsUp/BetterShield/"
 //        },
         {
           "Name": "IncludeDir19",
@@ -213,7 +213,7 @@
           "Type": "ImageText",
           "MinValue": null,
           "MaxValue": null,
-          "DefaultValue": "./Config/UserInterface/ImageText/EdoSZ/"
+          "DefaultValue": "Config/UserInterface/ImageText/EdoSZ/"
         },
         {
           "Name": "IncludeDir10",
@@ -224,7 +224,7 @@
           "Type": "StyleIcon",
           "MinValue": null,
           "MaxValue": null,
-          "DefaultValue": "./Config/StyleIcon/English/"
+          "DefaultValue": "Config/StyleIcon/English/"
         },
         {
           "Name": "IncludeDir24",
@@ -235,7 +235,7 @@
           "Type": "BootLogo",
           "MinValue": null,
           "MaxValue": null,
-          "DefaultValue": "./Config/UserInterface/BootLogo/LAWEF/"
+          "DefaultValue": "Config/UserInterface/BootLogo/LAWEF/"
         }
       ]
     },
@@ -252,7 +252,7 @@
           "Type": "HMCCollab",
           "MinValue": null,
           "MaxValue": null,
-          "DefaultValue": "./Core/Dummy/"
+          "DefaultValue": "Core/Dummy/"
         },
         {
           "Name": "IncludeDir21",
@@ -267,7 +267,7 @@
           "Type": "BootIntoHub",
           "MinValue": null,
           "MaxValue": null,
-          "DefaultValue": "./Config/FloodedCity/BootIntoHub/"
+          "DefaultValue": "Config/FloodedCity/BootIntoHub/"
         },
         {
           "Name": "IncludeDir22",
@@ -282,7 +282,7 @@
           "Type": "TimeSwitchScene",
           "MinValue": null,
           "MaxValue": null,
-          "DefaultValue": "./Core/Dummy/"
+          "DefaultValue": "Core/Dummy/"
         }
 //        {
 //          "Name": "IncludeDir27",
@@ -297,7 +297,22 @@
 //          "Type": "HUBGraphics1",
 //          "MinValue": null,
 //          "MaxValue": null,
-//          "DefaultValue": "./Core/Dummy/"
+//          "DefaultValue": "Core/Dummy/"
+//        }
+//        {
+//          "Name": "IncludeDir28",
+//          "DisplayName": "Game Version",
+//          "Description": [
+//            "Set game version and DLC installation status.",
+//			"",
+//			"If text in the UI looks scrambled in some scenes in game (the World Map), this is the setting you change.",
+//			"",
+//			"1.0 (Retail) is experimental as the mod loader may fail to load the archives when stack upon each other as they are."
+//          ],
+//          "Type": "GameVersionLanguages",
+//          "MinValue": null,
+//          "MaxValue": null,
+//          "DefaultValue": "Core/Dummy/"
 //        }
       ]
     }
@@ -306,7 +321,7 @@
     "BaseContent": [
       {
         "DisplayName": "Enabled",
-        "Value": "./Core/Base/",
+        "Value": "Core/Base/",
         "Description": [
           "Base Like a Werehog for Sonic Unleashed.",
           "",
@@ -315,7 +330,7 @@
       },
       {
         "DisplayName": "Disabled",
-        "Value": "./Core/Dummy/",
+        "Value": "Core/Dummy/",
         "Description": [
           "Disables the base Like a Werehog.",
           "",
@@ -326,7 +341,7 @@
     "Gaiden": [
       {
         "DisplayName": "Enabled",
-        "Value": "./Core/Gaiden/",
+        "Value": "Core/Gaiden/",
         "Description": [
           "Like a Werehog Gaiden.",
           "",
@@ -335,7 +350,7 @@
       },
       {
         "DisplayName": "Disabled",
-        "Value": "./Core/Dummy/",
+        "Value": "Core/Dummy/",
         "Description": [
           "Disables the Like a Werehog Gaiden."
         ]
@@ -344,7 +359,7 @@
     "ExtremeFury": [
       {
         "DisplayName": "Enabled",
-        "Value": "./Core/Kiwami/",
+        "Value": "Core/Kiwami/",
         "Description": [
           "Like a Werehog: Extreme Fury.",
           "",
@@ -359,7 +374,7 @@
       },
       {
         "DisplayName": "Disabled",
-        "Value": "./Core/Dummy/",
+        "Value": "Core/Dummy/",
         "Description": [
           "Disables the Like a Werehog: Extreme Fury."
         ]
@@ -368,7 +383,7 @@
     "DifficultyLAW": [
       {
         "DisplayName": "Reduced",
-        "Value": "./Config/Difficulty/Reduced/",
+        "Value": "Config/Difficulty/Reduced/",
         "Description": [
           "Reduced difficulty.",
           "",
@@ -388,7 +403,7 @@
       },
       {
         "DisplayName": "Normal",
-        "Value": "./Core/Dummy/",
+        "Value": "Core/Dummy/",
         "Description": [
           "Normal difficulty.",
           "",
@@ -397,7 +412,7 @@
       },
       {
         "DisplayName": "Legend Mode",
-        "Value": "./Config/Difficulty/LegendMode/",
+        "Value": "Config/Difficulty/LegendMode/",
         "Description": [
           "Legend difficulty.",
           "",
@@ -412,7 +427,7 @@
       },
       {
         "DisplayName": "Gaia May Cry Mode",
-        "Value": "./Config/Difficulty/GaiaMayCry/",
+        "Value": "Config/Difficulty/GaiaMayCry/",
         "Description": [
           "Gaia May Cry difficulty.",
           "",
@@ -425,7 +440,7 @@
       },
       {
         "DisplayName": "Legend May Cry Mode",
-        "Value": "./Config/Difficulty/LegendMayCry/",
+        "Value": "Config/Difficulty/LegendMayCry/",
         "Description": [
           "Legend May Cry difficulty.",
           "",
@@ -442,7 +457,7 @@
     "DifficultyHMC": [
       {
         "DisplayName": "Normal",
-        "Value": "./Core/Dummy/",
+        "Value": "Core/Dummy/",
         "Description": [
           "Normal difficulty.",
           "",
@@ -451,7 +466,7 @@
       },
       {
         "DisplayName": "Expert",
-        "Value": "./Config/Difficulty/HMCExpert/",
+        "Value": "Config/Difficulty/HMCExpert/",
         "Description": [
           "Expert difficulty.",
           "",
@@ -462,7 +477,7 @@
     "FurQuality": [
       {
         "DisplayName": "No Fur",
-        "Value": "./Config/Fur/NoQuality/",
+        "Value": "Config/Fur/NoQuality/",
         "Description": [
           "No fur quality.",
           "",
@@ -471,7 +486,7 @@
       },
       {
         "DisplayName": "Default",
-        "Value": "./Core/Dummy/",
+        "Value": "Core/Dummy/",
         "Description": [
           "Default fur quality.",
           "",
@@ -480,7 +495,7 @@
       },
       {
         "DisplayName": "High Quality",
-        "Value": "./Config/Fur/HighQuality/",
+        "Value": "Config/Fur/HighQuality/",
         "Description": [
           "High fur quality.",
           "",
@@ -491,14 +506,14 @@
     "BattleTheme": [
       {
         "DisplayName": "Enabled",
-        "Value": "./Config/BattleTheme/",
+        "Value": "Config/BattleTheme/",
         "Description": [
           "Use the battle theme included in Like a Werehog."
         ]
       },
       {
         "DisplayName": "Disabled",
-        "Value": "./Core/Dummy/",
+        "Value": "Core/Dummy/",
         "Description": [
           "Disables the battle theme included in Like a Werehog."
         ]
@@ -507,14 +522,14 @@
     "Jingle": [
       {
         "DisplayName": "Enabled",
-        "Value": "./Config/Jingle/",
+        "Value": "Config/Jingle/",
         "Description": [
           "Use the jingles included in Like a Werehog."
         ]
       },
       {
         "DisplayName": "Disabled",
-        "Value": "./Core/Dummy/",
+        "Value": "Core/Dummy/",
         "Description": [
           "Disables the jingles included in Like a Werehog."
         ]
@@ -523,14 +538,14 @@
     "ExtraMedia": [
       {
         "DisplayName": "Enabled",
-        "Value": "./Config/ExtraMedia/",
+        "Value": "Config/ExtraMedia/",
         "Description": [
           "Use the extra media included in Like a Werehog."
         ]
       },
       {
         "DisplayName": "Disabled",
-        "Value": "./Core/Dummy/",
+        "Value": "Core/Dummy/",
         "Description": [
           "Disables the extra media included in Like a Werehog."
         ]
@@ -539,7 +554,7 @@
     "OneHitKO": [
       {
         "DisplayName": "Enabled",
-        "Value": "./Config/OneHitKO/",
+        "Value": "Config/OneHitKO/",
         "Description": [
           "Enables One Hit KO.",
           "",
@@ -552,7 +567,7 @@
       },
       {
         "DisplayName": "Disabled",
-        "Value": "./Config/ForeignInputSystem/",
+        "Value": "Config/ForeignInputSystem/",
         "Description": [
           "Disables One Hit KO."
         ]
@@ -561,7 +576,7 @@
     "RingAllergy": [
       {
         "DisplayName": "Gradual",
-        "Value": "./Config/RingAllergy/Gradual/",
+        "Value": "Config/RingAllergy/Gradual/",
         "Description": [
           "Enables Gradual death Ring Allergy.",
           "",
@@ -570,7 +585,7 @@
       },
       {
         "DisplayName": "Instant",
-        "Value": "./Config/RingAllergy/Instant/",
+        "Value": "Config/RingAllergy/Instant/",
         "Description": [
           "Enables Instant death Ring Allergy.",
           "",
@@ -579,7 +594,7 @@
       },
       {
         "DisplayName": "Disabled",
-        "Value": "./Core/Dummy/",
+        "Value": "Core/Dummy/",
         "Description": [
           "Disables Ring Allergy."
         ]
@@ -588,7 +603,7 @@
     "HMCCollab": [
       {
         "DisplayName": "Enabled",
-        "Value": "./Config/HMC0/",
+        "Value": "Config/HMC0/",
         "Description": [
           "Enables access to the additional stage that's part of the HedgehogMayCry Collab.",
           "",
@@ -597,7 +612,7 @@
       }
 //      {
 //        "DisplayName": "Disabled",
-//        "Value": "./Core/Dummy/",
+//        "Value": "Core/Dummy/",
 //        "Description": [
 //          "Disables the HMC Collab stage."
 //        ]
@@ -606,21 +621,21 @@
     "StyleIcon": [
       {
         "DisplayName": "English",
-        "Value": "./Config/StyleIcon/English/",
+        "Value": "Config/StyleIcon/English/",
         "Description": [
           "Use the default English style icons."
         ]
       },
       {
         "DisplayName": "Japanese",
-        "Value": "./Config/StyleIcon/Japanese/",
+        "Value": "Config/StyleIcon/Japanese/",
         "Description": [
           "Use the Japanese style icons."
         ]
       },
       {
         "DisplayName": "DMC Inspired",
-        "Value": "./Config/StyleIcon/DMCInspired/",
+        "Value": "Config/StyleIcon/DMCInspired/",
         "Description": [
           "Use the DMC Inspired bonus style icons."
         ]
@@ -629,7 +644,7 @@
     "HeadsUp": [
       {
         "DisplayName": "Default",
-        "Value": "./Config/UserInterface/HeadsUp/BetterShield/",
+        "Value": "Config/UserInterface/HeadsUp/BetterShield/",
         "Description": [
           "Use the default HUD."
         ]
@@ -638,14 +653,14 @@
     "ImageText": [
       {
         "DisplayName": "Original",
-        "Value": "./Config/UserInterface/ImageText/EdoSZ/",
+        "Value": "Config/UserInterface/ImageText/EdoSZ/",
         "Description": [
           "Use the original Like a Werehog text that uses the EdoSZ font."
         ]
       },
       {
         "DisplayName": "Faithful",
-        "Value": "./Config/UserInterface/ImageText/Faithful/",
+        "Value": "Config/UserInterface/ImageText/Faithful/",
         "Description": [
           "Use the faithful Like a Werehog text that sticks to the games original art style."
         ]
@@ -654,7 +669,7 @@
     "GameplayModel": [
       {
         "DisplayName": "Enabled",
-        "Value": "./Config/GameplayModel/Vanilla+/",
+        "Value": "Config/GameplayModel/Vanilla+/",
         "Description": [
           "Enables the unique gameplay models.",
 		  "",
@@ -663,7 +678,7 @@
       },
 	  {
         "DisplayName": "Enabled + Bonus Additions",
-        "Value": "./Config/GameplayModel/Update/",
+        "Value": "Config/GameplayModel/Update/",
         "Description": [
           "Enables the unique gameplay models plus the additional models for all gameplay styles added as part of update 1.3.10.",
 		  "",
@@ -672,7 +687,7 @@
       },
       {
         "DisplayName": "Disabled",
-        "Value": "./Core/Dummy/",
+        "Value": "Core/Dummy/",
         "Description": [
           "Disables the unique gameplay models."
         ]
@@ -681,7 +696,7 @@
     "BootIntoHub": [
       {
         "DisplayName": "Enabled",
-        "Value": "./Config/FloodedCity/BootIntoHub/",
+        "Value": "Config/FloodedCity/BootIntoHub/",
         "Description": [
           "Enables booting directly into the ETF HUB World for Like a Werehog.",
           "",
@@ -690,7 +705,7 @@
       },
       {
         "DisplayName": "Disabled",
-        "Value": "./Core/Dummy/",
+        "Value": "Core/Dummy/",
         "Description": [
           "Disables booting directly into the ETF HUB World for Like a Werehog."
         ]
@@ -699,14 +714,14 @@
     "TimeSwitchScene": [
       {
         "DisplayName": "Enabled",
-        "Value": "./Config/FloodedCity/TimeSwitch/0001/",
+        "Value": "Config/FloodedCity/TimeSwitch/0001/",
         "Description": [
           "Enables the additional lighting scene."
         ]
       },
       {
         "DisplayName": "Disabled",
-        "Value": "./Config/FloodedCity/TimeSwitch/Default/",
+        "Value": "Config/FloodedCity/TimeSwitch/Default/",
         "Description": [
           "Disables the additional lighting scene."
         ]
@@ -715,23 +730,43 @@
     "HUBGraphics1": [
       {
         "DisplayName": "Sea Layer",
-        "Value": "./Core/Dummy/",
+        "Value": "Core/Dummy/",
         "Description": [
           "Sea will be present below the buildings."
         ]
       },
       {
         "DisplayName": "Fog Layer",
-        "Value": "./Config/FloodedCity/Graphics/Cloud/",
+        "Value": "Config/FloodedCity/Graphics/Cloud/",
         "Description": [
           "Fog will be present below the buildings."
         ]
       }
     ],
+    "GameVersionLanguages": [
+      {
+        "DisplayName": "1.0 or 1.0.2 w/o DLC [EXPERIMENTAL]",
+        "Value": "Config/RetailLanguages/",
+        "Description": [
+          "Use this option if you do not have the DLC installed, this works for both an updated or non-updated game.",
+		  "",
+		  "This option is experimental, so you may run into issues."
+        ]
+      },
+      {
+        "DisplayName": "1.0.2 w/ DLC",
+        "Value": "Core/Dummy/",
+        "Description": [
+          "Use this option if you have the DLC installed.",
+		  "",
+		  "This is the default and intended way to play the mod."
+        ]
+      },
+    ],
     "BootLogo": [
       {
         "DisplayName": "A",
-        "Value": "./Config/UserInterface/BootLogo/FIS/",
+        "Value": "Config/UserInterface/BootLogo/FIS/",
         "Description": [
 		  "Foreign Input System.",
 		  "",
@@ -740,7 +775,7 @@
       },
       {
         "DisplayName": "B",
-        "Value": "./Config/UserInterface/BootLogo/LAW/",
+        "Value": "Config/UserInterface/BootLogo/LAW/",
         "Description": [
 		  "Like a Werehog.",
 		  "",
@@ -749,7 +784,7 @@
       },
 	  {
         "DisplayName": "C",
-        "Value": "./Config/UserInterface/BootLogo/LAWClassic/",
+        "Value": "Config/UserInterface/BootLogo/LAWClassic/",
         "Description": [
 		  "Like a Werehog Classic.",
 		  "",
@@ -758,7 +793,7 @@
       },
 	  {
         "DisplayName": "D",
-        "Value": "./Config/UserInterface/BootLogo/LAWEF/",
+        "Value": "Config/UserInterface/BootLogo/LAWEF/",
         "Description": [
 		  "Like a Werehog: Extreme Fury.",
 		  "",
@@ -767,7 +802,7 @@
       },
 	  {
         "DisplayName": "E",
-        "Value": "./Config/UserInterface/BootLogo/LAWDD/",
+        "Value": "Config/UserInterface/BootLogo/LAWDD/",
         "Description": [
 		  "Like a Werehog: Dragon Dojo.",
 		  "",
@@ -776,7 +811,7 @@
       },
 	  {
         "DisplayName": "F",
-        "Value": "./Config/UserInterface/BootLogo/LAWGaiden/",
+        "Value": "Config/UserInterface/BootLogo/LAWGaiden/",
         "Description": [
 		  "Like a Werehog Gaiden.",
 		  "",
@@ -785,7 +820,7 @@
       },
 	  {
         "DisplayName": "G",
-        "Value": "./Config/UserInterface/BootLogo/LAW0/",
+        "Value": "Config/UserInterface/BootLogo/LAW0/",
         "Description": [
 		  "Like a Werehog 0.",
 		  "",
@@ -794,7 +829,7 @@
       },
 	  {
         "DisplayName": "H",
-        "Value": "./Config/UserInterface/BootLogo/LAW_Crescent/",
+        "Value": "Config/UserInterface/BootLogo/LAW_Crescent/",
         "Description": [
 		  "Like a Werehog.",
 		  "",
@@ -803,7 +838,7 @@
       },
 	  {
         "DisplayName": "I",
-        "Value": "./Config/UserInterface/BootLogo/LAW_Crescent_Classic/",
+        "Value": "Config/UserInterface/BootLogo/LAW_Crescent_Classic/",
         "Description": [
 		  "Like a Werehog.",
 		  "",
@@ -812,7 +847,7 @@
       },
 	  {
         "DisplayName": "J",
-        "Value": "./Config/UserInterface/BootLogo/LAWNightmare/",
+        "Value": "Config/UserInterface/BootLogo/LAWNightmare/",
         "Description": [
 		  "Nightmare.",
 		  "",
@@ -821,7 +856,7 @@
       },
 	  {
         "DisplayName": "L",
-        "Value": "./Config/UserInterface/BootLogo/HMC0/",
+        "Value": "Config/UserInterface/BootLogo/HMC0/",
         "Description": [
 		  "Hedgehog May Cry 0.",
 		  "",
@@ -832,14 +867,14 @@
     "DebugStyle": [
       {
         "DisplayName": "Enabled",
-        "Value": "./Core/Debug/",
+        "Value": "Core/Debug/",
         "Description": [
           "Enables the debug style over (Chaotic) the base Werehog style."
         ]
       },
       {
         "DisplayName": "Disabled",
-        "Value": "./Core/Dummy/",
+        "Value": "Core/Dummy/",
         "Description": [
           "Disables the debug style."
         ]
