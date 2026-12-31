@@ -1,6 +1,6 @@
 ## Update 1.0.6.
 - Added full translations for new text and dialogue added by the mod.
-
+aaqasasas
 The text was translated with DeepL and thus may be prone to mistranslations, if you notice any, please report them to me in the comments section of the mod.
 
 ## Update 1.0.5.
