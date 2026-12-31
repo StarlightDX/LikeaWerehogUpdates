@@ -1,7 +1,7 @@
 # You will need to update again.
 
 ## Version 1.0.3
-- Update prepper.
+- Update testing.
 
 ## Version 1.0
-- GitHub support.
+- Update over GitHub support.
